@@ -1,10 +1,7 @@
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@vpnclashfa - 21
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?allowInsecure=1&fp=chrome#@vpnclashfa - 20
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#@vpnclashfa - 19
-trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#@vpnclashfa - 18
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@vpnclashfa - 17
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?fp=chrome&host=0yh5fx0h24pv.global.ssl.fastly.net&mode=auto&path=%2F&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&sni=office.net&type=xhttp#@vpnclashfa - 16
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.143:443?host=109hzdgypyx2.global.ssl.fastly.net&mode=auto&path=%2F&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&sni=office.net&type=xhttp#@vpnclashfa - 15
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@vpnclashfa - 18
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?allowInsecure=1&fp=chrome#@vpnclashfa - 17
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#@vpnclashfa - 16
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#@vpnclashfa - 15
 trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?allowInsecure=1&fp=chrome#@vpnclashfa - 14
 trojan://669d0ac7b5b64ebbb1abb75d5d540a5c@104.16.159.6:443?path=%2F6b777a91&security=tls&host=bangladeshipatri.com&type=ws&sni=bangladeshipatri.com#@vpnclashfa - 13
 trojan://600421cf-11d7-429f-a65b-c30397f1bc03@86.106.119.23:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=gr.freeguard.org#@vpnclashfa - 12
